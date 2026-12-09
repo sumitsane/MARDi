@@ -1,0 +1,111 @@
+# ======================================================================
+# CEOS-ARD Semantic Metadata Enricher – configuration
+# Everything that used to be hardcoded lives here.
+# Comment out / expand entries as needed.
+# ======================================================================
+
+# ----------------------------------------------------------------------
+# CEOS-ARD crosswalk (aligned with stac-extensions/ceos-ard v0.2.0)
+# ----------------------------------------------------------------------
+ceos_ogc_crosswalk:
+  landsat_sr:
+    ceosard_type: optical
+    ceosard_spec: SR
+    ceosard_version: "5.0.1"
+    pfs_name: "Surface Reflectance (SR) v5.0.1"
+    ceos_uri: "https://ceos.org/ard/files/PFS/SR/v5.0.1/CEOS-ARD_Product_Family_Specification_Surface_Reflectance-v5.0.1.pdf"
+    measurement_term: "Surface Reflectance"
+    measurement_def: >
+      The fraction of incoming solar radiation reflected from Earth's
+      surface after atmospheric correction.
+    ogc_property_uri: "http://www.opengis.net/def/property/OGC/0/SurfaceReflectance"
+    ogc_uom_uri: "http://www.opengis.net/def/uom/OGC/1.0/unity"
+    required_thresholds: [platform, instrument, epsg, atmospheric_correction, cloud_mask]
+
+  nisar_nrb:
+    ceosard_type: radar
+    ceosard_spec: NRB
+    ceosard_version: "1.0"
+    pfs_name: "Normalised Radar Backscatter (NRB) v1.0 (Combined SAR)"
+    ceos_uri: "https://ceos.org/ard/files/PFS/SAR/v1.3.1/CEOS-ARD_PFS_SAR_v1.3.1.pdf"
+    measurement_term: "Gamma Naught (γ⁰) Radiometrically Terrain Corrected"
+    measurement_def: >
+      Radar backscatter normalized using terrain-flattened illuminated area.
+    ogc_property_uri: "http://www.opengis.net/def/property/OGC/0/RadarBackscatter"
+    ogc_uom_uri: "http://www.opengis.net/def/uom/OGC/1.0/dB"
+    required_thresholds: [platform, instrument, epsg, dem_reference, speckle_filtering]
+
+# ----------------------------------------------------------------------
+# Landsat band specifications
+# ----------------------------------------------------------------------
+landsat_band_specs:
+  SR_B2: {name: SR_B2, common_name: blue,  center_wavelength: 0.48, full_width_half_max: 0.06}
+  SR_B3: {name: SR_B3, common_name: green, center_wavelength: 0.56, full_width_half_max: 0.06}
+  SR_B4: {name: SR_B4, common_name: red,   center_wavelength: 0.65, full_width_half_max: 0.04}
+  SR_B5: {name: SR_B5, common_name: nir,   center_wavelength: 0.86, full_width_half_max: 0.03}
+
+# ----------------------------------------------------------------------
+# STAC extension URIs
+# Comment out any extension you don't want to declare.
+# ----------------------------------------------------------------------
+extensions:
+  base:
+    - "https://stac-extensions.github.io/ceos-ard/v0.2.0/schema.json"
+    - "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+    # - "https://stac-extensions.github.io/processing/v1.1.0/schema.json"   # needs a processing:* field
+  landsat_sr:
+    - "https://stac-extensions.github.io/eo/v1.1.0/schema.json"
+  nisar_nrb:
+    - "https://stac-extensions.github.io/sar/v1.0.0/schema.json"
+    - "https://stac-extensions.github.io/sat/v1.0.0/schema.json"
+
+# ----------------------------------------------------------------------
+# Default / fallback properties per mission type.
+# These are merged into the STAC Item properties.  Any value that the
+# parser extracts will override the defaults below.
+# ----------------------------------------------------------------------
+default_properties:
+  landsat_sr:
+    eo:cloud_cover: 0
+    processing:level: L2
+  nisar_nrb:
+    sar:instrument_mode: QP
+    sar:frequency_band: L
+    sar:product_type: GCOV
+    sat:orbit_state: ascending
+    processing:level: L2
+
+# ----------------------------------------------------------------------
+# NISAR fallback values (used when the ISO 19115 XML lacks a field)
+# ----------------------------------------------------------------------
+nisar_defaults:
+  platform: NISAR
+  instrument: L-SAR
+  dem_reference: "Copernicus GLO-30"
+  speckle_filtering: "None (Unfiltered GCOV)"
+  sar_polarizations: ["HH", "HV"]
+  sar_frequency_band: L
+
+# ----------------------------------------------------------------------
+# NISAR asset templates.  {id} is substituted with the item id.
+# ----------------------------------------------------------------------
+nisar_asset_templates:
+  - key: GCOV_HDF5
+    href: "./{id}.h5"
+    media_type: application/x-hdf5
+    roles: [data, backscatter]
+    sar_polarizations_from_meta: true
+  - key: MASK_LAYOVER_SHADOW
+    href: "./{id}_mask.tif"
+    media_type: image/tiff; application=geotiff
+    roles: [metadata, quality]
+
+# ----------------------------------------------------------------------
+# Landsat asset template.  Band assets are generated from
+# landsat_band_specs; this defines the QA asset.
+# ----------------------------------------------------------------------
+landsat_qa_asset:
+  key: QA_PIXEL
+  href: "./{qa_file}"
+  media_type: image/tiff; application=geotiff; profile=cloud-optimized
+  roles: [metadata, cloud, quality]

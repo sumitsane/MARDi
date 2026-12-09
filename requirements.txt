@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+requests
+lxml
+pystac
+python-multipart
+stac-validator
+stac-valid
+pyyaml
+folium
+streamlit-folium

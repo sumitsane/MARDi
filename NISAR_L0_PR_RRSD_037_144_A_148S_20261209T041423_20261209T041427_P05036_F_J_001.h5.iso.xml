@@ -1,0 +1,1030 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gmd:DS_Series xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:gco="http://www.isotc211.org/2005/gco" xmlns:xs="http://www.isotc211.org/2005/xs" xmlns:eos="http://earthdata.nasa.gov/schema/eos" xmlns:echo="http://www.echo.nasa.gov/ingest/schemas/operatations" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:gmi="http://www.isotc211.org/2005/gmi" xmlns:gmx="http://www.isotc211.org/2005/gmx">
+  <gmd:composedOf>
+    <gmd:DS_DataSet>
+      <gmd:has>
+        <gmi:MI_Metadata>
+          <gmd:fileIdentifier>
+            <gco:CharacterString>NISAR_L0_PR_RRSD_037_144_A_148S_20261209T041423_20261209T041427_P05036_F_J_001.h5.iso.xml</gco:CharacterString>
+          </gmd:fileIdentifier>
+          <gmd:language>
+            <gco:CharacterString>eng</gco:CharacterString>
+          </gmd:language>
+          <gmd:characterSet>
+            <gmd:MD_CharacterSetCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode" codeListValue="utf8">utf8</gmd:MD_CharacterSetCode>
+          </gmd:characterSet>
+          <gmd:hierarchyLevel>
+            <gmd:MD_ScopeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_ScopeCode" codeListValue="dataset">dataset</gmd:MD_ScopeCode>
+          </gmd:hierarchyLevel>
+          <gmd:contact>
+            <gmd:CI_ResponsibleParty>
+              <gmd:organisationName>
+                <gco:CharacterString>Jet Propulsion Laboratory</gco:CharacterString>
+              </gmd:organisationName>
+              <gmd:contactInfo>
+                <gmd:CI_Contact gml:id="JPLcontactInfo">
+                  <gmd:address>
+                    <gmd:CI_Address>
+                      <gmd:deliveryPoint>
+                        <gco:CharacterString>4800 Oak Grove Drive</gco:CharacterString>
+                      </gmd:deliveryPoint>
+                      <gmd:city>
+                        <gco:CharacterString>Pasadena</gco:CharacterString>
+                      </gmd:city>
+                      <gmd:administrativeArea>
+                        <gco:CharacterString>CA</gco:CharacterString>
+                      </gmd:administrativeArea>
+                      <gmd:postalCode>
+                        <gco:CharacterString>91109</gco:CharacterString>
+                      </gmd:postalCode>
+                      <gmd:country>
+                        <gco:CharacterString>USA</gco:CharacterString>
+                      </gmd:country>
+                      <gmd:electronicMailAddress>
+                        <gco:CharacterString>nisar-sds-ops@jpl.nasa.gov</gco:CharacterString>
+                      </gmd:electronicMailAddress>
+                    </gmd:CI_Address>
+                  </gmd:address>
+                </gmd:CI_Contact>
+              </gmd:contactInfo>
+              <gmd:role>
+                <gmd:CI_RoleCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="pointOfContact">pointOfContact</gmd:CI_RoleCode>
+              </gmd:role>
+            </gmd:CI_ResponsibleParty>
+          </gmd:contact>
+          <gmd:dateStamp>
+            <gco:DateTime>2026-12-09T08:12:41.224274Z</gco:DateTime>
+          </gmd:dateStamp>
+          <gmd:metadataStandardName>
+            <gco:CharacterString>ISO 19115-2 Geographic Information - Metadata Part 2: Extensions for acquisition and processing</gco:CharacterString>
+          </gmd:metadataStandardName>
+          <gmd:metadataStandardVersion>
+            <gco:CharacterString>ISO 19115-2:2019(E)</gco:CharacterString>
+          </gmd:metadataStandardVersion>
+          <gmd:spatialRepresentationInfo>
+            <gmd:MD_GridSpatialRepresentation>
+              <gmd:numberOfDimensions>
+                <gco:Integer>2</gco:Integer>
+              </gmd:numberOfDimensions>
+              <gmd:axisDimensionProperties>
+                <gmd:MD_Dimension>
+                  <gmd:dimensionName>
+                    <gmd:MD_DimensionNameTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_DimensionNameTypeCode" codeListValue="row">row</gmd:MD_DimensionNameTypeCode>
+                  </gmd:dimensionName>
+                  <gmd:dimensionSize>
+                        <gco:Integer>25970</gco:Integer>
+                      </gmd:dimensionSize>
+                      <gmd:resolution>
+                        <gco:Length uom="meter">6.245676208333333</gco:Length>
+                      </gmd:resolution>
+                    <gmd:dimensionSize>
+                        <gco:Integer>6492</gco:Integer>
+                      </gmd:dimensionSize>
+                      <gmd:resolution>
+                        <gco:Length uom="meter">24.982704833333333</gco:Length>
+                      </gmd:resolution>
+                    </gmd:MD_Dimension>
+              </gmd:axisDimensionProperties>
+              <gmd:axisDimensionProperties>
+                <gmd:MD_Dimension>
+                  <gmd:dimensionName>
+                    <gmd:MD_DimensionNameTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_DimensionNameTypeCode" codeListValue="column">column</gmd:MD_DimensionNameTypeCode>
+                  </gmd:dimensionName>
+                  <gmd:dimensionSize>
+                        <gco:Integer>7646</gco:Integer>
+                      </gmd:dimensionSize>
+                      <gmd:resolution>
+                        <gco:Length uom="meter">3.548957978861386</gco:Length>
+                      </gmd:resolution>
+                    <gmd:dimensionSize>
+                        <gco:Integer>7646</gco:Integer>
+                      </gmd:dimensionSize>
+                      <gmd:resolution>
+                        <gco:Length uom="meter">3.5490084292302613</gco:Length>
+                      </gmd:resolution>
+                    </gmd:MD_Dimension>
+              </gmd:axisDimensionProperties>
+              <gmd:cellGeometry>
+                <gmd:MD_CellGeometryCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_CellGeometryCode" codeListValue="area">area</gmd:MD_CellGeometryCode>
+              </gmd:cellGeometry>
+              <gmd:transformationParameterAvailability>
+                <gco:Boolean>false</gco:Boolean>
+              </gmd:transformationParameterAvailability>
+            </gmd:MD_GridSpatialRepresentation>
+          </gmd:spatialRepresentationInfo>
+          <gmd:identificationInfo>
+            <gmd:MD_DataIdentification>
+              <gmd:citation>
+                <gmd:CI_Citation>
+                  <gmd:title>
+                    <gmx:FileName>NISAR_L0_PR_RRSD_037_144_A_148S_20261209T041423_20261209T041427_P05036_F_J_001.h5</gmx:FileName>
+                  </gmd:title>
+                  <gmd:alternateTitle>
+                    <gco:CharacterString>radar signal data (RRSD)</gco:CharacterString>
+                  </gmd:alternateTitle>
+                  <gmd:date>
+                    <gmd:CI_Date>
+                      <gmd:date>
+                        <gco:DateTime>2026-12-09T08:12:41.224274Z</gco:DateTime>
+                      </gmd:date>
+                      <gmd:dateType>
+                        <gmd:CI_DateTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_DateTypeCode" codeListValue="creation">creation</gmd:CI_DateTypeCode>
+                      </gmd:dateType>
+                    </gmd:CI_Date>
+                  </gmd:date>
+                  <gmd:edition>
+                    <gco:CharacterString>1.0.20</gco:CharacterString>
+                  </gmd:edition>
+                  <gmi:identifier>
+                    <gmd:RS_Identifier>
+                      <gmd:code>
+                        <gco:CharacterString>P05036</gco:CharacterString>
+                      </gmd:code>
+                      <gmd:codeSpace>
+                        <gco:CharacterString>gov.nasa.esdis.umm.crid</gco:CharacterString>
+                      </gmd:codeSpace>
+                    </gmd:RS_Identifier>
+                  </gmi:identifier>
+                  <gmd:citedResponsibleParty>
+                    <gmd:CI_ResponsibleParty>
+                      <gmd:organisationName>
+                        <gco:CharacterString>Jet Propulsion Laboratory</gco:CharacterString>
+                      </gmd:organisationName>
+                      <gmd:contactInfo>
+                        <gmd:CI_Contact xlink:href="#JPLcontactInfo"/>
+                      </gmd:contactInfo>
+                      <gmd:role>
+                        <gmd:CI_RoleCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="originator">originator</gmd:CI_RoleCode>
+                      </gmd:role>
+                    </gmd:CI_ResponsibleParty>
+                  </gmd:citedResponsibleParty>
+                  <gmd:presentationForm>
+                    <gmd:CI_PresentationFormCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_PresentationFormCode" codeListValue="documentDigital">documentDigital</gmd:CI_PresentationFormCode>
+                  </gmd:presentationForm>
+                  <gmd:series>
+                    <gmd:CI_Series>
+                      <gmd:name>
+                        <gco:CharacterString>The granule for the generation of this product has been acquired as part of the NISAR mission. The NISAR satellite was launched on {launch date}. NISAR has a 12-day repeat cycle.</gco:CharacterString>
+                      </gmd:name>
+                    </gmd:CI_Series>
+                  </gmd:series>
+                </gmd:CI_Citation>
+              </gmd:citation>
+              <gmd:abstract>
+                <gco:CharacterString>The block floating point quantized samples from L0A raw data product are decoded and packed into complete range lines in the L0B product.</gco:CharacterString>
+              </gmd:abstract>
+              <gmd:status>
+                <gmd:MD_ProgressCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_ProgressCode" codeListValue="completed">completed</gmd:MD_ProgressCode>
+              </gmd:status>
+              <gmd:resourceMaintenance>
+                <gmd:MD_MaintenanceInformation>
+                  <gmd:maintenanceAndUpdateFrequency>
+                    <gmd:MD_MaintenanceFrequencyCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_MaintenanceFrequencyCode" codeListValue="asNeeded">asNeeded</gmd:MD_MaintenanceFrequencyCode>
+                  </gmd:maintenanceAndUpdateFrequency>
+                </gmd:MD_MaintenanceInformation>
+              </gmd:resourceMaintenance>
+              <gmd:descriptiveKeywords>
+                <gmd:MD_Keywords>
+                  <gmd:keyword>
+                    <gco:CharacterString>NISAR</gco:CharacterString>
+                  </gmd:keyword>
+                  <gmd:type>
+                    <gmd:MD_KeywordTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="platform">platform</gmd:MD_KeywordTypeCode>
+                  </gmd:type>
+                  <gmd:thesaurusName>
+                    <gmd:CI_Citation>
+                      <gmd:title>
+                        <gco:CharacterString>NASA Platform Keywords</gco:CharacterString>
+                      </gmd:title>
+                      <gmd:date gco:nilReason="unknown"/>
+                      <gmd:citedResponsibleParty>
+                        <gmd:CI_ResponsibleParty>
+                          <gmd:organisationName>
+                            <gco:CharacterString>NASA</gco:CharacterString>
+                          </gmd:organisationName>
+                          <gmd:positionName>
+                            <gco:CharacterString>User Support Office</gco:CharacterString>
+                          </gmd:positionName>
+                          <gmd:contactInfo>
+                            <gmd:CI_Contact>
+                              <gmd:onlineResource>
+                                <gmd:CI_OnlineResource>
+                                  <gmd:linkage>
+                                    <gmd:URL>https://support.earthdata.nasa.gov/</gmd:URL>
+                                  </gmd:linkage>
+                                  <gmd:name>
+                                    <gco:CharacterString>Earthdata Support</gco:CharacterString>
+                                  </gmd:name>
+                                  <gmd:description>
+                                    <gco:CharacterString>File an issue or provide feedback</gco:CharacterString>
+                                  </gmd:description>
+                                  <gmd:function>
+                                    <gmd:CI_OnLineFunctionCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_OnLineFunctionCode" codeListValue="information">information</gmd:CI_OnLineFunctionCode>
+                                  </gmd:function>
+                                </gmd:CI_OnlineResource>
+                              </gmd:onlineResource>
+                            </gmd:CI_Contact>
+                          </gmd:contactInfo>
+                          <gmd:role>
+                            <gmd:CI_RoleCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="custodian">custodian</gmd:CI_RoleCode>
+                          </gmd:role>
+                        </gmd:CI_ResponsibleParty>
+                      </gmd:citedResponsibleParty>
+                    </gmd:CI_Citation>
+                  </gmd:thesaurusName>
+                </gmd:MD_Keywords>
+              </gmd:descriptiveKeywords>
+              <gmd:descriptiveKeywords>
+                <gmd:MD_Keywords>
+                  <gmd:keyword>
+                    <gco:CharacterString>L-SAR</gco:CharacterString>
+                  </gmd:keyword>
+                  <gmd:type>
+                    <gmd:MD_KeywordTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="instrument">instrument</gmd:MD_KeywordTypeCode>
+                  </gmd:type>
+                  <gmd:thesaurusName>
+                    <gmd:CI_Citation/>
+                    <gmd:CI_Citation gco:nilReason="unknown">
+                      <gmd:title>
+                        <gco:CharacterString>NASA Instrument Keywords</gco:CharacterString>
+                      </gmd:title>
+                      <gmd:citedResponsibleParty>
+                        <gmd:CI_ResponsibleParty>
+                          <gmd:organisationName>
+                            <gco:CharacterString>NASA</gco:CharacterString>
+                          </gmd:organisationName>
+                          <gmd:positionName>
+                            <gco:CharacterString>User Support Office</gco:CharacterString>
+                          </gmd:positionName>
+                          <gmd:contactInfo>
+                            <gmd:CI_Contact>
+                              <gmd:onlineResource>
+                                <gmd:CI_OnlineResource>
+                                  <gmd:linkage>
+                                    <gmd:URL>https://support.earthdata.nasa.gov/</gmd:URL>
+                                  </gmd:linkage>
+                                  <gmd:name>
+                                    <gco:CharacterString>Earthdata Support</gco:CharacterString>
+                                  </gmd:name>
+                                  <gmd:description>
+                                    <gco:CharacterString>File an issue or provide feedback</gco:CharacterString>
+                                  </gmd:description>
+                                  <gmd:function>
+                                    <gmd:CI_OnLineFunctionCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_OnLineFunctionCode" codeListValue="information">information</gmd:CI_OnLineFunctionCode>
+                                  </gmd:function>
+                                </gmd:CI_OnlineResource>
+                              </gmd:onlineResource>
+                            </gmd:CI_Contact>
+                          </gmd:contactInfo>
+                          <gmd:role>
+                            <gmd:CI_RoleCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="custodian">custodian</gmd:CI_RoleCode>
+                          </gmd:role>
+                        </gmd:CI_ResponsibleParty>
+                      </gmd:citedResponsibleParty>
+                    </gmd:CI_Citation>
+                  </gmd:thesaurusName>
+                </gmd:MD_Keywords>
+              </gmd:descriptiveKeywords>
+              <gmd:descriptiveKeywords>
+                <gmd:MD_Keywords>
+                  <gmd:keyword>
+                    <gco:CharacterString>10.5067/NIL0BRRSD-V1</gco:CharacterString>
+                  </gmd:keyword>
+                  <gmd:type>
+                    <gmd:MD_KeywordTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="project">project</gmd:MD_KeywordTypeCode>
+                  </gmd:type>
+                  <gmd:thesaurusName>
+                    <gmd:CI_Citation/>
+                    <gmd:CI_Citation gco:nilReason="unknown">
+                      <gmd:title>
+                        <gco:CharacterString>NASA Related URL Content Type Keywords</gco:CharacterString>
+                      </gmd:title>
+                      <gmd:citedResponsibleParty>
+                        <gmd:CI_ResponsibleParty>
+                          <gmd:organisationName>
+                            <gco:CharacterString>NASA</gco:CharacterString>
+                          </gmd:organisationName>
+                          <gmd:positionName>
+                            <gco:CharacterString>User Support Office</gco:CharacterString>
+                          </gmd:positionName>
+                          <gmd:contactInfo>
+                            <gmd:CI_Contact>
+                              <gmd:onlineResource>
+                                <gmd:CI_OnlineResource>
+                                  <gmd:linkage>
+                                    <gmd:URL>https://doi.org/10.5067/NIL0RRSD-B1</gmd:URL>
+                                  </gmd:linkage>
+                                  <gmd:name>
+                                    <gco:CharacterString>Data set landing page</gco:CharacterString>
+                                  </gmd:name>
+                                  <gmd:description>
+                                    <gco:CharacterString>Landing page of the NISAR L0B RRSD product</gco:CharacterString>
+                                  </gmd:description>
+                                  <gmd:function>
+                                    <gmd:CI_OnLineFunctionCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_OnLineFunctionCode" codeListValue="information">information</gmd:CI_OnLineFunctionCode>
+                                  </gmd:function>
+                                </gmd:CI_OnlineResource>
+                              </gmd:onlineResource>
+                            </gmd:CI_Contact>
+                          </gmd:contactInfo>
+                          <gmd:role>
+                            <gmd:CI_RoleCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="custodian">custodian</gmd:CI_RoleCode>
+                          </gmd:role>
+                        </gmd:CI_ResponsibleParty>
+                      </gmd:citedResponsibleParty>
+                    </gmd:CI_Citation>
+                  </gmd:thesaurusName>
+                </gmd:MD_Keywords>
+              </gmd:descriptiveKeywords>
+              <gmd:resourceConstraints>
+                <gmd:MD_LegalConstraints>
+                  <gmd:accessConstraints>
+                    <gmd:MD_RestrictionCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_RestrictionCode" codeListValue="otherRestrictions">otherRestrictions</gmd:MD_RestrictionCode>
+                  </gmd:accessConstraints>
+                  <gmd:useConstraints>
+                    <gmd:MD_RestrictionCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_RestrictionCode" codeListValue="otherRestrictions">otherRestrictions</gmd:MD_RestrictionCode>
+                  </gmd:useConstraints>
+                  <gmd:otherConstraints>
+                    <gco:CharacterString>Creative Commons Zero v1.0 Universal (https://spdx.org/licenses/CC0-1.0.html)</gco:CharacterString>
+                  </gmd:otherConstraints>
+                </gmd:MD_LegalConstraints>
+              </gmd:resourceConstraints>
+              <gmd:aggregationInfo>
+                <gmd:MD_AggregateInformation>
+                  <gmd:aggregateDataSetName>
+                    <gmd:CI_Citation>
+                      <gmd:title>
+                        <gco:CharacterString>NISAR Project Homepage</gco:CharacterString>
+                      </gmd:title>
+                      <gmd:date gco:nilReason="unknown"/>
+                      <gmd:citedResponsibleParty>
+                        <gmd:CI_ResponsibleParty>
+                          <gmd:contactInfo>
+                            <gmd:CI_Contact>
+                              <gmd:onlineResource>
+                                <gmd:CI_OnlineResource>
+                                  <gmd:linkage>
+                                    <gmd:URL>https://nisar.jpl.nasa.gov/</gmd:URL>
+                                  </gmd:linkage>
+                                  <gmd:description>
+                                    <gco:CharacterString>NISAR Project homepage</gco:CharacterString>
+                                  </gmd:description>
+                                  <gmd:function>
+                                    <gmd:CI_OnLineFunctionCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_OnLineFunctionCode" codeListValue="information">information</gmd:CI_OnLineFunctionCode>
+                                  </gmd:function>
+                                </gmd:CI_OnlineResource>
+                              </gmd:onlineResource>
+                            </gmd:CI_Contact>
+                          </gmd:contactInfo>
+                          <gmd:role>
+                            <gmd:CI_RoleCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="custodian">custodian</gmd:CI_RoleCode>
+                          </gmd:role>
+                        </gmd:CI_ResponsibleParty>
+                      </gmd:citedResponsibleParty>
+                    </gmd:CI_Citation>
+                  </gmd:aggregateDataSetName>
+                  <gmd:associationType>
+                    <gmd:DS_AssociationTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="LargerWorkCitation">LargerWorkCitation</gmd:DS_AssociationTypeCode>
+                  </gmd:associationType>
+                </gmd:MD_AggregateInformation>
+              </gmd:aggregationInfo>
+              <gmd:spatialRepresentationType>
+                <gmd:MD_SpatialRepresentationTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_SpatialRepresentationTypeCode" codeListValue="grid">grid</gmd:MD_SpatialRepresentationTypeCode>
+              </gmd:spatialRepresentationType>
+              <gmd:language>
+                <gco:CharacterString>eng</gco:CharacterString>
+              </gmd:language>
+              <gmd:characterSet>
+                <gmd:MD_CharacterSetCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode" codeListValue="utf8">utf8</gmd:MD_CharacterSetCode>
+              </gmd:characterSet>
+              <gmd:topicCategory>
+                <gmd:MD_TopicCategoryCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_TopicCategoryCode" codeListValue="geoscientificInformation">geoscientificInformation</gmd:MD_TopicCategoryCode>
+              </gmd:topicCategory>
+              <gmd:environmentDescription>
+                <gco:CharacterString>Data product generated in HDF5 format with ISO 19115 conformant metadata.</gco:CharacterString>
+              </gmd:environmentDescription>
+              <gmd:extent>
+                <gmd:EX_Extent>
+                  <gmd:description>
+                    <gco:CharacterString>geographic and temporal extent of the product</gco:CharacterString>
+                  </gmd:description>
+                  <gmd:geographicElement>
+                    <gmd:EX_BoundingPolygon gml:id="imageBoundingPolygon">
+                      <gmd:extentTypeCode>
+                        <gco:Boolean>true</gco:Boolean>
+                      </gmd:extentTypeCode>
+                      <gmd:polygon>
+                        <gml:Polygon>
+                          <gml:exterior>
+                            <gml:LinearRing>
+                              <gml:posList>17.3967068819361 29.3490490847568 -0.000000005669484,17.3893791160398 29.3726774828326 -0.000000007086864,17.3820479981663 29.3963054577541 -0.000000006378185,17.3747135530213 29.4199329027896 -0.00000000708688,17.3673757764486 29.4435598172674 -0.000000007795578,17.3600346352433 29.4671863069921 -0.000000006378207,17.3526901830799 29.4908121591705 -0.000000005669524,17.3453423578742 29.5144375853871 -0.000000007795605,17.3379911842602 29.5380624793264 -0.000000007086922,17.3306366581285 29.5616868400302 -0.000000006378238,17.3232787461693 29.5853107733063 -0.000000006378245,17.0405622043376 29.519689898445 0,16.769449045103 29.4561880733685 -0.000000000708689,16.5081567308659 29.3944512859381 -0.000000002126061,16.2552989271707 29.3342042348888 0,16.0097735358837 29.27522810991 0,15.7706882589465 29.2173457921984 0,15.537309384771 29.1604117019476 0.00000136916755,15.3090255426656 29.1043045750657 0.000000491821753,15.08532140197 29.0489222359869 0.000000180003431,14.8657581803766 28.994177727249 0.0000000708673,14.8736489660234 28.9707144649037 0.000000068032529,14.8815357517779 28.9472506477733 0.000000066615107,14.8894185919079 28.9237861149579 0.000000068032371,14.8972974908503 28.9003208677898 0.000000069449631,14.9051724040026 28.876855067698 0.00000006944955,14.91304343473 28.8533883930497 0.000000068032134,14.9209104888905 28.829921167069 0.00000006661472,14.928773620579 28.8064532288615 0.000000069449309,14.9366328343315 28.7829845793244 0.000000069449228,14.9444880854537 28.7595153805195 0.000000068031818,15.1635976223633 28.8141006364549 0.000000181418671,15.3868357766371 28.8693240883705 0.00000049181602,15.6146401313171 28.9252725651181 0.000001364899537,15.8475245972985 28.9820480884355 -0.000000000708673,16.0860988458416 29.0397717363626 0,16.3310945284598 29.0985888607381 -0.000000001417353,16.5834014090942 29.1586762967292 0,16.8441184144383 29.2202524954232 0,17.1146278277811 29.2835922932151 0,17.3967068819361 29.3490490847568 -0.000000005669484</gml:posList>
+                            </gml:LinearRing>
+                          </gml:exterior>
+                        </gml:Polygon>
+                      </gmd:polygon>
+                    </gmd:EX_BoundingPolygon>
+                  </gmd:geographicElement>
+                  <gmd:temporalElement>
+                    <gmd:EX_TemporalExtent gml:id="imageTemporalExtent">
+                      <gmd:extent>
+                        <gml:TimePeriod>
+                          <gmd:description>
+                            <gco:CharacterString>start and end zero Doppler time of data acquisition</gco:CharacterString>
+                          </gmd:description>
+                          <gml:beginPosition>
+                            <gco:CharacterString>2026-12-09T04:14:23.087791530</gco:CharacterString>
+                          </gml:beginPosition>
+                          <gml:endPosition>
+                            <gco:CharacterString>2026-12-09T04:14:27.087257021</gco:CharacterString>
+                          </gml:endPosition>
+                        </gml:TimePeriod>
+                      </gmd:extent>
+                    </gmd:EX_TemporalExtent>
+                  </gmd:temporalElement>
+                </gmd:EX_Extent>
+              </gmd:extent>
+            </gmd:MD_DataIdentification>
+          </gmd:identificationInfo>
+          <gmd:distributionInfo>
+            <gmd:MD_Distribution>
+              <gmd:distributionFormat>
+                <gmd:MD_Format>
+                  <gmd:name>
+                    <gco:CharacterString>HDF5</gco:CharacterString>
+                  </gmd:name>
+                  <gmd:version>
+                    <gco:CharacterString>1.14.5</gco:CharacterString>
+                  </gmd:version>
+                </gmd:MD_Format>
+              </gmd:distributionFormat>
+              <gmd:distributor>
+                <gmd:MD_Distributor>
+                  <gmd:distributorContact>
+                    <gmd:CI_ResponsibleParty>
+                      <gmd:organisationName>
+                        <gco:CharacterString>Alaska Satellite Facility</gco:CharacterString>
+                      </gmd:organisationName>
+                      <gmd:contactInfo>
+                        <gmd:CI_Contact gml:id="ASFcontactInfo">
+                          <gmd:phone>
+                            <gmd:CI_Telephone>
+                              <gmd:voice>
+                                <gco:CharacterString>907-474-5041</gco:CharacterString>
+                              </gmd:voice>
+                            </gmd:CI_Telephone>
+                          </gmd:phone>
+                          <gmd:address>
+                            <gmd:CI_Address>
+                              <gmd:deliveryPoint>
+                                <gco:CharacterString>2156 Koyukuk Dr.</gco:CharacterString>
+                              </gmd:deliveryPoint>
+                              <gmd:city>
+                                <gco:CharacterString>Fairbanks</gco:CharacterString>
+                              </gmd:city>
+                              <gmd:administrativeArea>
+                                <gco:CharacterString>AK</gco:CharacterString>
+                              </gmd:administrativeArea>
+                              <gmd:postalCode>
+                                <gco:CharacterString>99775-7320</gco:CharacterString>
+                              </gmd:postalCode>
+                              <gmd:country>
+                                <gco:CharacterString>USA</gco:CharacterString>
+                              </gmd:country>
+                              <gmd:electronicMailAddress>
+                                <gco:CharacterString>uso@asf.alaska.edu</gco:CharacterString>
+                              </gmd:electronicMailAddress>
+                            </gmd:CI_Address>
+                          </gmd:address>
+                        </gmd:CI_Contact>
+                      </gmd:contactInfo>
+                      <gmd:role>
+                        <gmd:CI_RoleCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="distributor">distributor</gmd:CI_RoleCode>
+                      </gmd:role>
+                    </gmd:CI_ResponsibleParty>
+                  </gmd:distributorContact>
+                  <gmd:distributionOrderProcess>
+                    <gmd:MD_StandardOrderProcess>
+                      <gmd:fees>
+                        <gco:CharacterString>free</gco:CharacterString>
+                      </gmd:fees>
+                    </gmd:MD_StandardOrderProcess>
+                  </gmd:distributionOrderProcess>
+                </gmd:MD_Distributor>
+              </gmd:distributor>
+            </gmd:MD_Distribution>
+          </gmd:distributionInfo>
+          <gmd:dataQualityInfo>
+            <gmd:DQ_DataQuality>
+              <gmd:scope>
+                <gmd:DQ_Scope>
+                  <gmd:level>
+                    <gmd:MD_ScopeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_ScopeCode" codeListValue="dataset">dataset</gmd:MD_ScopeCode>
+                  </gmd:level>
+                </gmd:DQ_Scope>
+              </gmd:scope>
+              <gmd:report>
+                <gmd:DQ_QuantitativeAttributeAccuracy>
+                  <gmd:nameOfMeasure>
+                    <gco:CharacterString>processing type</gco:CharacterString>
+                  </gmd:nameOfMeasure>
+                  <gmd:evaluationMethodType>
+                    <gmd:DQ_EvaluationMethodTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#DQ_EvaluationMethodTypeCode" codeListValue="directInternal">directInternal</gmd:DQ_EvaluationMethodTypeCode>
+                  </gmd:evaluationMethodType>
+                  <gmd:result>
+                    <gmd:DQ_QuantitativeResult>
+                      <gmd:valueUnit gco:nilReason="inapplicable"/>
+                      <gmd:value>
+                        <gco:Record xsi:type="CharacterString_PropertyType">
+                          <gco:CharacterString>Nominal</gco:CharacterString>
+                        </gco:Record>
+                      </gmd:value>
+                    </gmd:DQ_QuantitativeResult>
+                  </gmd:result>
+                </gmd:DQ_QuantitativeAttributeAccuracy>
+              </gmd:report>
+              <gmd:report>
+                <gmd:DQ_QuantitativeAttributeAccuracy>
+                  <gmd:nameOfMeasure>
+                    <gco:CharacterString>urgent observation</gco:CharacterString>
+                  </gmd:nameOfMeasure>
+                  <gmd:evaluationMethodType>
+                    <gmd:DQ_EvaluationMethodTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#DQ_EvaluationMethodTypeCode" codeListValue="directInternal">directInternal</gmd:DQ_EvaluationMethodTypeCode>
+                  </gmd:evaluationMethodType>
+                  <gmd:result>
+                    <gmd:DQ_QuantitativeResult>
+                      <gmd:valueUnit gco:nilReason="inapplicable"/>
+                      <gmd:value>
+                        <gco:Record xsi:type="CharacterString_PropertyType">
+                          <gco:CharacterString>FALSE</gco:CharacterString>
+                        </gco:Record>
+                      </gmd:value>
+                    </gmd:DQ_QuantitativeResult>
+                  </gmd:result>
+                </gmd:DQ_QuantitativeAttributeAccuracy>
+              </gmd:report>
+              <gmd:report>
+                <gmd:DQ_QuantitativeAttributeAccuracy>
+                  <gmd:nameOfMeasure>
+                    <gco:CharacterString>diagnostic mode flag</gco:CharacterString>
+                  </gmd:nameOfMeasure>
+                  <gmd:evaluationMethodType>
+                    <gmd:DQ_EvaluationMethodTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#DQ_EvaluationMethodTypeCode" codeListValue="directInternal">directInternal</gmd:DQ_EvaluationMethodTypeCode>
+                  </gmd:evaluationMethodType>
+                  <gmd:result>
+                    <gmd:DQ_QuantitativeResult>
+                      <gmd:valueUnit gco:nilReason="inapplicable"/>
+                      <gmd:value>
+                        <gco:Record xsi:type="CharacterString_PropertyType">
+                          <gco:CharacterString>0</gco:CharacterString>
+                        </gco:Record>
+                      </gmd:value>
+                    </gmd:DQ_QuantitativeResult>
+                  </gmd:result>
+                </gmd:DQ_QuantitativeAttributeAccuracy>
+              </gmd:report>
+              <gmd:report>
+                <gmd:DQ_QuantitativeAttributeAccuracy>
+                  <gmd:nameOfMeasure>
+                    <gco:CharacterString>joint observation flag</gco:CharacterString>
+                  </gmd:nameOfMeasure>
+                  <gmd:evaluationMethodType>
+                    <gmd:DQ_EvaluationMethodTypeCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#DQ_EvaluationMethodTypeCode" codeListValue="directInternal">directInternal</gmd:DQ_EvaluationMethodTypeCode>
+                  </gmd:evaluationMethodType>
+                  <gmd:result>
+                    <gmd:DQ_QuantitativeResult>
+                      <gmd:valueUnit gco:nilReason="inapplicable"/>
+                      <gmd:value>
+                        <gco:Record xsi:type="CharacterString_PropertyType">
+                          <gco:CharacterString>FALSE</gco:CharacterString>
+                        </gco:Record>
+                      </gmd:value>
+                    </gmd:DQ_QuantitativeResult>
+                  </gmd:result>
+                </gmd:DQ_QuantitativeAttributeAccuracy>
+              </gmd:report>
+              <gmd:lineage>
+                <gmd:LI_Lineage>
+                  <gmd:statement>
+                    <gco:CharacterString>NISAR L0B product generated by JPL using ISCE (version R4), delivered by ASF</gco:CharacterString>
+                  </gmd:statement>
+                  <gmd:processStep>
+                    <gmi:LE_ProcessStep>
+                      <gmd:description>
+                        <gco:CharacterString>The algorithm generates a product that consists of time-sorted unpacked recordings of raw radar echo pulses and related radar instrument telemetry.</gco:CharacterString>
+                      </gmd:description>
+                      <gmd:dateTime>
+                        <gco:DateTime>2026-12-09T08:12:41.224274Z</gco:DateTime>
+                      </gmd:dateTime>
+                      <gmd:processor>
+                        <gmd:CI_ResponsibleParty>
+                          <gmd:organisationName>
+                            <gco:CharacterString>Jet Propulsion Laboratory</gco:CharacterString>
+                          </gmd:organisationName>
+                          <gmd:contactInfo xlink:href="#JPLcontactInfo"/>
+                          <gmd:role>
+                            <gmd:CI_RoleCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="processor">processor</gmd:CI_RoleCode>
+                          </gmd:role>
+                        </gmd:CI_ResponsibleParty>
+                      </gmd:processor>
+                      <gmd:source>
+                        <gmd:LI_Source>
+                          <gmd:description>
+                            <gco:CharacterString>Time tagged raw data packets and telemetry information.</gco:CharacterString>
+                          </gmd:description>
+                        </gmd:LI_Source>
+                      </gmd:source>
+                      <gmi:processingInformation>
+                        <gmi:LE_Processing>
+                          <gmi:identifier>
+                            <gmd:MD_Identifier>
+                              <gmd:code>
+                                <gco:CharacterString>L0B RRSD generation</gco:CharacterString>
+                              </gmd:code>
+                            </gmd:MD_Identifier>
+                          </gmi:identifier>
+                          <gmi:softwareReference>
+                            <gmd:CI_Citation>
+                              <gmd:title>
+                                <gco:CharacterString>L0B_L_PGE</gco:CharacterString>
+                              </gmd:title>
+                              <gmd:date gco:nilReason="inapplicable"/>
+                              <gmd:edition>
+                                <gco:CharacterString>R05.03.4</gco:CharacterString>
+                              </gmd:edition>
+                              <gmd:citedResponsibleParty>
+                                <gmd:CI_ResponsibleParty>
+                                  <gmd:organisationName>
+                                    <gco:CharacterString>Jet Propulsion Laboratory</gco:CharacterString>
+                                  </gmd:organisationName>
+                                  <gmd:role>
+                                    <gmd:CI_RoleCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="originator">originator</gmd:CI_RoleCode>
+                                  </gmd:role>
+                                </gmd:CI_ResponsibleParty>
+                              </gmd:citedResponsibleParty>
+                            </gmd:CI_Citation>
+                          </gmi:softwareReference>
+                        </gmi:LE_Processing>
+                      </gmi:processingInformation>
+                      <gmi:output>
+                        <gmd:LI_Source>
+                          <gmd:description>
+                            <gco:CharacterString>Radar signal data (L0B) - NISAR_L0_PR_RRSD_037_144_A_148S_20261209T041423_20261209T041427_P05036_F_J_001.h5</gco:CharacterString>
+                          </gmd:description>
+                        </gmd:LI_Source>
+                      </gmi:output>
+                    </gmi:LE_ProcessStep>
+                  </gmd:processStep>
+                  <gmd:source>
+                    <gmd:LI_Source>
+                      <gmd:description>
+                        <gco:CharacterString>Raw data (L0A) - ['NISAR_L0_RRST_VC29_20261209T061008_20261209T061013_P05036_J_001.bin', 'NISAR_L0_RRST_VC25_20261209T060928_20261209T060933_P05036_J_001.bin']</gco:CharacterString>
+                      </gmd:description>
+                    </gmd:LI_Source>
+                  </gmd:source>
+                </gmd:LI_Lineage>
+              </gmd:lineage>
+            </gmd:DQ_DataQuality>
+          </gmd:dataQualityInfo>
+          <gmd:metadataMaintenance>
+            <gmd:MD_MaintenanceInformation>
+              <gmd:maintenanceAndUpdateFrequency>
+                <gmd:MD_MaintenanceFrequencyCode codeList="https://cdn.earthdata.nasa.gov/iso/resources/Codelist/gmxCodelists.xml#MD_MaintenanceFrequencyCode" codeListValue="asNeeded">asNeeded</gmd:MD_MaintenanceFrequencyCode>
+              </gmd:maintenanceAndUpdateFrequency>
+            </gmd:MD_MaintenanceInformation>
+          </gmd:metadataMaintenance>
+          <gmi:acquisitionInformation>
+            <gmi:MI_AcquisitionInformation>
+              <gmi:instrument>
+                <gmi:MI_Instrument gml:id="sarInstrument">
+                  <gmi:identifier>
+                    <gmd:MD_Identifier>
+                      <gmd:code>
+                        <gco:CharacterString>SAR</gco:CharacterString>
+                      </gmd:code>
+                    </gmd:MD_Identifier>
+                  </gmi:identifier>
+                  <gmi:type>
+                    <gco:CharacterString>Synthetic Aperture Radar</gco:CharacterString>
+                  </gmi:type>
+                  <gmi:mountedOn xlink:href="#sarPlatform"/>
+                </gmi:MI_Instrument>
+              </gmi:instrument>
+              <gmi:platform>
+                <eos:EOS_Platform>
+                  <gmi:identifier>
+                    <gmd:MD_Identifier>
+                      <gmd:code>
+                        <gco:CharacterString>NISAR</gco:CharacterString>
+                      </gmd:code>
+                    </gmd:MD_Identifier>
+                  </gmi:identifier>
+                  <gmi:description>
+                    <gco:CharacterString>The NASA-ISRO Synthetic Aperture Radar (NISAR) mission is a joint project between NASA and ISRO to co-develop and launch a dual-frequency synthetic aperture radar on an Earth observation satellite.</gco:CharacterString>
+                  </gmi:description>
+                  <gmi:instrument xlink:href="#sarInstrument"/>
+                  <eos:otherPropertyType>
+                    <gco:RecordType xlink:href="http://earthdata.nasa.gov/schemas/eos/eos.xsd#xpointer(//element[@name='EOS_AdditionalAttributes'])">EOS Additional Attributes</gco:RecordType>
+                  </eos:otherPropertyType>
+                  <eos:otherProperty>
+                    <gco:Record>
+                      <eos:additionalAttributes>
+                        <eos:EOS_AdditionalAttributes>
+                          <eos:additionalAttribute>
+                            <eos:EOS_AdditionalAttribute>
+                              <eos:reference>
+                                <eos:EOS_AdditionalAttributeDescription>
+                                  <eos:type>
+                                    <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                  </eos:type>
+                                  <eos:name>
+                                    <eos:CharacterString>absolute orbit number</eos:CharacterString>
+                                  </eos:name>
+                                  <eos:description>
+                                    <eos:CharacterString>absolute orbit number of the image</eos:CharacterString>
+                                  </eos:description>
+                                  <eos:dataType>
+                                    <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="int">int</eos:EOS_AdditionalAttributeDataTypeCode>
+                                  </eos:dataType>
+                                </eos:EOS_AdditionalAttributeDescription>
+                              </eos:reference>
+                              <eos:value>
+                                <eos:CharacterString>7163</eos:CharacterString>
+                              </eos:value>
+                            </eos:EOS_AdditionalAttribute>
+                          </eos:additionalAttribute>
+                          <eos:additionalAttribute>
+                            <eos:EOS_AdditionalAttribute>
+                              <eos:reference>
+                                <eos:EOS_AdditionalAttributeDescription>
+                                  <eos:type>
+                                    <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                  </eos:type>
+                                  <eos:name>
+                                    <eos:CharacterString>look direction</eos:CharacterString>
+                                  </eos:name>
+                                  <eos:description>
+                                    <eos:CharacterString>look direction of the sensor</eos:CharacterString>
+                                  </eos:description>
+                                  <eos:dataType>
+                                    <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="string">string</eos:EOS_AdditionalAttributeDataTypeCode>
+                                  </eos:dataType>
+                                </eos:EOS_AdditionalAttributeDescription>
+                              </eos:reference>
+                              <eos:value>
+                                <eos:CharacterString>Left</eos:CharacterString>
+                              </eos:value>
+                            </eos:EOS_AdditionalAttribute>
+                          </eos:additionalAttribute>
+                          <eos:additionalAttribute>
+                            <eos:EOS_AdditionalAttribute>
+                              <eos:reference>
+                                <eos:EOS_AdditionalAttributeDescription>
+                                  <eos:type>
+                                    <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                  </eos:type>
+                                  <eos:name>
+                                    <eos:CharacterString>orbit direction</eos:CharacterString>
+                                  </eos:name>
+                                  <eos:description>
+                                    <eos:CharacterString>orbit direction of the sensor</eos:CharacterString>
+                                  </eos:description>
+                                  <eos:dataType>
+                                    <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="string">string</eos:EOS_AdditionalAttributeDataTypeCode>
+                                  </eos:dataType>
+                                </eos:EOS_AdditionalAttributeDescription>
+                              </eos:reference>
+                              <eos:value>
+                                <eos:CharacterString>Ascending</eos:CharacterString>
+                              </eos:value>
+                            </eos:EOS_AdditionalAttribute>
+                          </eos:additionalAttribute>
+                          <eos:additionalAttribute>
+                            <eos:EOS_AdditionalAttribute>
+                              <eos:reference>
+                                <eos:EOS_AdditionalAttributeDescription>
+                                  <eos:type>
+                                    <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                  </eos:type>
+                                  <eos:name>
+                                    <eos:CharacterString>list of frequencies</eos:CharacterString>
+                                  </eos:name>
+                                  <eos:description>
+                                    <eos:CharacterString>list of data frequencies in the product</eos:CharacterString>
+                                  </eos:description>
+                                  <eos:dataType>
+                                    <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="string">string</eos:EOS_AdditionalAttributeDataTypeCode>
+                                  </eos:dataType>
+                                </eos:EOS_AdditionalAttributeDescription>
+                              </eos:reference>
+                              <eos:value>
+                                <eos:CharacterString>['A', 'B']</eos:CharacterString>
+                              </eos:value>
+                            </eos:EOS_AdditionalAttribute>
+                          </eos:additionalAttribute>
+                          <eos:additionalAttribute>
+                              <eos:EOS_AdditionalAttribute>
+                                <eos:reference>
+                                  <eos:EOS_AdditionalAttributeDescription>
+                                    <eos:type>
+                                      <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                    </eos:type>
+                                    <eos:name>
+                                      <eos:CharacterString>list of transmit polarizations</eos:CharacterString>
+                                    </eos:name>
+                                    <eos:description>
+                                      <eos:CharacterString>list of transmit polarizations in the product - frequency A</eos:CharacterString>
+                                    </eos:description>
+                                    <eos:dataType>
+                                      <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="string">string</eos:EOS_AdditionalAttributeDataTypeCode>
+                                    </eos:dataType>
+                                  </eos:EOS_AdditionalAttributeDescription>
+                                </eos:reference>
+                                <eos:value>
+                                  <eos:CharacterString>['H']</eos:CharacterString>
+                                </eos:value>
+                              </eos:EOS_AdditionalAttribute>
+                            </eos:additionalAttribute>
+                            <eos:additionalAttribute>
+                              <eos:EOS_AdditionalAttribute>
+                                <eos:reference>
+                                  <eos:EOS_AdditionalAttributeDescription>
+                                    <eos:type>
+                                      <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                    </eos:type>
+                                    <eos:name>
+                                      <eos:CharacterString>list of transmit polarizations</eos:CharacterString>
+                                    </eos:name>
+                                    <eos:description>
+                                      <eos:CharacterString>list of transmit polarizations in the product - frequency B</eos:CharacterString>
+                                    </eos:description>
+                                    <eos:dataType>
+                                      <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="string">string</eos:EOS_AdditionalAttributeDataTypeCode>
+                                    </eos:dataType>
+                                  </eos:EOS_AdditionalAttributeDescription>
+                                </eos:reference>
+                                <eos:value>
+                                  <eos:CharacterString>['H']</eos:CharacterString>
+                                </eos:value>
+                              </eos:EOS_AdditionalAttribute>
+                            </eos:additionalAttribute>
+                            <eos:additionalAttribute>
+                              <eos:EOS_AdditionalAttribute>
+                                <eos:reference>
+                                  <eos:EOS_AdditionalAttributeDescription>
+                                    <eos:type>
+                                      <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                    </eos:type>
+                                    <eos:name>
+                                      <eos:CharacterString>list of receive polarizations</eos:CharacterString>
+                                    </eos:name>
+                                    <eos:description>
+                                      <eos:CharacterString>list of receive polarizations in the product - frequency A, txH polarization</eos:CharacterString>
+                                    </eos:description>
+                                    <eos:dataType>
+                                      <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="string">string</eos:EOS_AdditionalAttributeDataTypeCode>
+                                    </eos:dataType>
+                                  </eos:EOS_AdditionalAttributeDescription>
+                                </eos:reference>
+                                <eos:value>
+                                  <eos:CharacterString>['H', 'V']</eos:CharacterString>
+                                </eos:value>
+                              </eos:EOS_AdditionalAttribute>
+                            </eos:additionalAttribute>
+                            <eos:additionalAttribute>
+                              <eos:EOS_AdditionalAttribute>
+                                <eos:reference>
+                                  <eos:EOS_AdditionalAttributeDescription>
+                                    <eos:type>
+                                      <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                    </eos:type>
+                                    <eos:name>
+                                      <eos:CharacterString>list of receive polarizations</eos:CharacterString>
+                                    </eos:name>
+                                    <eos:description>
+                                      <eos:CharacterString>list of receive polarizations in the product - frequency B, txH polarization</eos:CharacterString>
+                                    </eos:description>
+                                    <eos:dataType>
+                                      <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="string">string</eos:EOS_AdditionalAttributeDataTypeCode>
+                                    </eos:dataType>
+                                  </eos:EOS_AdditionalAttributeDescription>
+                                </eos:reference>
+                                <eos:value>
+                                  <eos:CharacterString>['H', 'V']</eos:CharacterString>
+                                </eos:value>
+                              </eos:EOS_AdditionalAttribute>
+                            </eos:additionalAttribute>
+                            <eos:additionalAttribute>
+                            <eos:EOS_AdditionalAttribute>
+                              <eos:reference>
+                                <eos:EOS_AdditionalAttributeDescription>
+                                  <eos:type>
+                                    <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                  </eos:type>
+                                  <eos:name>
+                                    <eos:CharacterString>range bandwidth</eos:CharacterString>
+                                  </eos:name>
+                                  <eos:description>
+                                    <eos:CharacterString>acquisition range bandwidth - frequency B, txH polarization</eos:CharacterString>
+                                  </eos:description>
+                                  <eos:dataType>
+                                    <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="float">float</eos:EOS_AdditionalAttributeDataTypeCode>
+                                  </eos:dataType>
+                                  <eos:parameterUnitsOfMeasure>
+                                    <eos:CharacterString>Hz</eos:CharacterString>
+                                  </eos:parameterUnitsOfMeasure>
+                                </eos:EOS_AdditionalAttributeDescription>
+                              </eos:reference>
+                              <eos:value>
+                                <eos:CharacterString>5000000.0</eos:CharacterString>
+                              </eos:value>
+                            </eos:EOS_AdditionalAttribute>
+                          </eos:additionalAttribute>
+                          <eos:additionalAttribute>
+                            <eos:EOS_AdditionalAttribute>
+                              <eos:reference>
+                                <eos:EOS_AdditionalAttributeDescription>
+                                  <eos:type>
+                                    <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                  </eos:type>
+                                  <eos:name>
+                                    <eos:CharacterString>center frequency</eos:CharacterString>
+                                  </eos:name>
+                                  <eos:description>
+                                    <eos:CharacterString>center frequency of the acquisition - frequency A, txH polarization</eos:CharacterString>
+                                  </eos:description>
+                                  <eos:dataType>
+                                    <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="float">float</eos:EOS_AdditionalAttributeDataTypeCode>
+                                  </eos:dataType>
+                                  <eos:parameterUnitsOfMeasure>
+                                    <eos:CharacterString>Hz</eos:CharacterString>
+                                  </eos:parameterUnitsOfMeasure>
+                                </eos:EOS_AdditionalAttributeDescription>
+                              </eos:reference>
+                              <eos:value>
+                                <eos:CharacterString>1229000000.0</eos:CharacterString>
+                              </eos:value>
+                            </eos:EOS_AdditionalAttribute>
+                          </eos:additionalAttribute>
+                          <eos:additionalAttribute>
+                            <eos:EOS_AdditionalAttribute>
+                              <eos:reference>
+                                <eos:EOS_AdditionalAttributeDescription>
+                                  <eos:type>
+                                    <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="acquisitionInformation">acquisitionInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                  </eos:type>
+                                  <eos:name>
+                                    <eos:CharacterString>center frequency</eos:CharacterString>
+                                  </eos:name>
+                                  <eos:description>
+                                    <eos:CharacterString>center frequency of the acquisition - frequency B, txH polarization</eos:CharacterString>
+                                  </eos:description>
+                                  <eos:dataType>
+                                    <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="float">float</eos:EOS_AdditionalAttributeDataTypeCode>
+                                  </eos:dataType>
+                                  <eos:parameterUnitsOfMeasure>
+                                    <eos:CharacterString>Hz</eos:CharacterString>
+                                  </eos:parameterUnitsOfMeasure>
+                                </eos:EOS_AdditionalAttributeDescription>
+                              </eos:reference>
+                              <eos:value>
+                                <eos:CharacterString>1293500000.0</eos:CharacterString>
+                              </eos:value>
+                            </eos:EOS_AdditionalAttribute>
+                          </eos:additionalAttribute>
+                          <eos:additionalAttribute>
+                            <eos:EOS_AdditionalAttribute>
+                              <eos:reference>
+                                <eos:EOS_AdditionalAttributeDescription>
+                                  <eos:type>
+                                    <eos:EOS_AdditionalAttributeTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeTypeCode" codeListValue="platformInformation">platformInformation</eos:EOS_AdditionalAttributeTypeCode>
+                                  </eos:type>
+                                  <eos:name>
+                                    <eos:CharacterString>orbit type</eos:CharacterString>
+                                  </eos:name>
+                                  <eos:description>
+                                    <eos:CharacterString>maturity of orbit information</eos:CharacterString>
+                                  </eos:description>
+                                  <eos:dataType>
+                                    <eos:EOS_AdditionalAttributeDataTypeCode codeList="http://earthdata.nasa.gov/metadata/resources/codelist.xml#EOS_AdditionalAttributeDataTypeCode" codeListValue="string">string</eos:EOS_AdditionalAttributeDataTypeCode>
+                                  </eos:dataType>
+                                </eos:EOS_AdditionalAttributeDescription>
+                              </eos:reference>
+                              <eos:value>
+                                <eos:CharacterString>FOE</eos:CharacterString>
+                              </eos:value>
+                            </eos:EOS_AdditionalAttribute>
+                          </eos:additionalAttribute>
+                        </eos:EOS_AdditionalAttributes>
+                      </eos:additionalAttributes>
+                    </gco:Record>
+                  </eos:otherProperty>
+                </eos:EOS_Platform>
+              </gmi:platform>
+            </gmi:MI_AcquisitionInformation>
+          </gmi:acquisitionInformation>
+        </gmi:MI_Metadata>
+      </gmd:has>
+    </gmd:DS_DataSet>
+  </gmd:composedOf>
+  <gmd:seriesMetadata gco:nilReason="inapplicable"/>
+</gmd:DS_Series>
