@@ -61,7 +61,7 @@ API at `http://127.0.0.1:8000`; health check at `GET /health`.
 **2. Frontend** (second terminal):
 
 ~~~
-streamlit run fronted.py
+streamlit run frontend.py
 ~~~
 
 Open the printed URL (typically `http://localhost:8501`). The frontend targets `http://127.0.0.1:8000` via the `API_URL` constant at the top of `fronted.py`.
