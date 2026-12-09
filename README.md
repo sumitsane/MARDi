@@ -22,14 +22,88 @@ The repository currently includes example parsers and configuration for two form
 
 ---
 
-## Architecture
-+---------------------+        HTTP        +---------------------+
-|  Streamlit frontend |  --------------->  |  FastAPI backend    |
-|  (fronted.py)       |                    |  (backend.py)       |
-|                     |  <---------------  |                     |
-|  - upload XML       |   JSON responses   |  - parse XML        |
-|  - edit thresholds  |                    |  - build STAC Item  |
-|  - map preview      |                    |  - validate STAC    |
-|  - download JSON-LD |                    |  - read config.yaml |
-+---------------------+                    +---------------------+
+## Requirements
 
+Python 3.10+.
+
+~~~
+fastapi
+uvicorn[standard]
+python-multipart
+lxml
+requests
+pystac
+stac-valid
+pyyaml
+streamlit
+folium
+streamlit-folium
+~~~
+
+> The validator is published as **`stac-valid`** but imported as `import stac_validator`.
+
+~~~
+pip install -r requirements.txt
+~~~
+
+---
+
+## Running locally
+
+**1. Backend** (repo root):
+
+~~~
+python -m uvicorn backend:app --reload --port 8000
+~~~
+
+API at `http://127.0.0.1:8000`; health check at `GET /health`.
+
+**2. Frontend** (second terminal):
+
+~~~
+streamlit run fronted.py
+~~~
+
+Open the printed URL (typically `http://localhost:8501`). The frontend targets `http://127.0.0.1:8000` via the `API_URL` constant at the top of `fronted.py`.
+
+---
+
+## Usage
+
+1. Upload a mission metadata file.
+2. Review the detected CEOS-ARD family and glossary definition.
+3. Gap-fill the threshold fields (atmospheric correction + cloud mask for optical; DEM reference + speckle filtering for radar).
+4. Inspect the spatial extent on the map and the temporal extent below it.
+5. Generate the STAC JSON-LD — validated against STAC core and every declared extension.
+6. Download the validated Item. The button is locked on validation failure, with the error type and message shown instead.
+
+---
+
+## Supported formats
+
+The core application is format-independent. Whether a given metadata file can be processed depends on whether a parser exists for its format and a matching entry exists in `config.yaml`.
+
+**Included in this repository (reference implementations):**
+
+| Format | Status |
+|---|---|
+| Landsat 8/9 MTL XML | Implemented, validated end-to-end |
+| NISAR ISO 19115-2 XML | Implemented, validated end-to-end |
+
+These two are examples of the onboarding pattern, not the boundary of what MARDi can handle. Adding a third format requires no changes to the backend endpoints, STAC generation, validation, or UI.
+
+---
+
+## Contributing
+
+Fork, branch, commit, push, open a PR. Prefer `config.yaml` changes over parser edits; add a parser branch only when the source XML differs structurally from the existing formats.
+
+---
+
+## License
+
+The documentation, configuration files, and other non-software content in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
+
+You are free to share and adapt this content for non-commercial purposes, provided you give appropriate credit, provide a link to the license, and indicate if changes were made. Commercial use is not permitted.
+
+The source code (`backend.py`, `fronted.py`) is licensed separately. See `LICENSE-CODE` for terms.
