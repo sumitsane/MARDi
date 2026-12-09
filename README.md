@@ -102,8 +102,7 @@ Fork, branch, commit, push, open a PR. Prefer `config.yaml` changes over parser 
 
 ## License
 
-The documentation, configuration files, and other non-software content in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
+The documentation, configuration files, and software content in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
 
 You are free to share and adapt this content for non-commercial purposes, provided you give appropriate credit, provide a link to the license, and indicate if changes were made. Commercial use is not permitted.
-
-The source code (`backend.py`, `fronted.py`) is licensed separately. See `LICENSE-CODE` for terms.
+See `LICENSE-CODE` for terms.
