@@ -64,7 +64,7 @@ API at `http://127.0.0.1:8000`; health check at `GET /health`.
 streamlit run frontend.py
 ~~~
 
-Open the printed URL (typically `http://localhost:8501`). The frontend targets `http://127.0.0.1:8000` via the `API_URL` constant at the top of `fronted.py`.
+Open the printed URL (typically `http://localhost:8501`). The frontend targets `http://127.0.0.1:8000` via the `API_URL` constant at the top of `frontend.py`.
 
 ---
 
@@ -90,7 +90,7 @@ The core application is format-independent. Whether a given metadata file can be
 | Landsat 8/9 MTL XML | Implemented, validated end-to-end |
 | NISAR ISO 19115-2 XML | Implemented, validated end-to-end |
 
-These two are examples of the onboarding pattern, not the boundary of what MARDi can handle. Adding a third format requires no changes to the backend endpoints, STAC generation, validation, or UI.
+
 
 ---
 
@@ -105,4 +105,4 @@ Fork, branch, commit, push, open a PR. Prefer `config.yaml` changes over parser 
 The documentation, configuration files, and software content in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
 
 You are free to share and adapt this content for non-commercial purposes, provided you give appropriate credit, provide a link to the license, and indicate if changes were made. Commercial use is not permitted.
-See `LICENSE-CODE` for terms.
+
