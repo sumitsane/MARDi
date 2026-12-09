@@ -23,3 +23,13 @@ The repository currently includes example parsers and configuration for two form
 ---
 
 ## Architecture
++---------------------+        HTTP        +---------------------+
+|  Streamlit frontend |  --------------->  |  FastAPI backend    |
+|  (fronted.py)       |                    |  (backend.py)       |
+|                     |  <---------------  |                     |
+|  - upload XML       |   JSON responses   |  - parse XML        |
+|  - edit thresholds  |                    |  - build STAC Item  |
+|  - map preview      |                    |  - validate STAC    |
+|  - download JSON-LD |                    |  - read config.yaml |
++---------------------+                    +---------------------+
+
