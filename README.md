@@ -1,6 +1,6 @@
 # MARDi
 
-**M**etadata for **A**RD: interactive **R**endering and **D**ata validation.
+**M**etadata for **A**RD: **R**endering and **D**ata validation **i**nteractively.
 
 A two-tier web application for building, visualising, and validating **CEOS-ARD** (Analysis Ready Data) semantic metadata as **STAC Items**. Upload mission metadata, review and gap-fill the CEOS-ARD threshold fields, preview the spatial and temporal extent on a map, and download a schema-validated STAC JSON-LD document.
 
