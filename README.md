@@ -4,7 +4,7 @@
 
 A two-tier web application for building, visualising, and validating **CEOS-ARD** (Analysis Ready Data) semantic metadata as **STAC Items**. Upload mission metadata, review and gap-fill the CEOS-ARD threshold fields, preview the spatial and temporal extent on a map, and download a schema-validated STAC JSON-LD document.
 
-MARDi is format-agnostic: mission behaviour is driven by `config.yaml` and a pluggable parser registry, not by code branches. Any ARD mission whose metadata can be reduced to a mission-neutral record — identifier, platform, instrument, acquisition time, EPSG, bbox, assets — can be onboarded by adding a parser and a configuration entry. The STAC generation, validation, and UI layers need no changes.
+MARDi is format-agnostic: mission behaviour is driven by `config.yaml` and a pluggable parser registry, not by code branches. Any ARD mission whose metadata can be reduced to a mission-neutral record (identifier, platform, instrument, acquisition time, EPSG, bbox, assets) can be onboarded by adding a parser and a configuration entry. The STAC generation, validation, and UI layers need no changes.
 
 The repository currently includes example parsers and configuration for two formats, provided as reference implementations of the onboarding pattern. Additional formats can be added without touching the core application.
 
