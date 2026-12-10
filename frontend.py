@@ -13,7 +13,7 @@ st.set_page_config(
     page_icon="🛰️"
 )
 
-st.title("🛰️ CEOS-ARD Semantic Metadata Builder (NISAR & Landsat)")
+st.title("🛰️ CEOS-ARD Semantic Metadata Builder")
 st.markdown(
     "Upload **Landsat MTL XML** or **NISAR ISO 19115 XML** to map against "
     "CEOS-ARD Glossary terms and OGC RAINBOW URIs."
